@@ -1,0 +1,47 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.55" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="32" y1="26" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1f3f9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- App tile -->
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+
+  <!-- Note paper with folded corner -->
+  <g filter="url(#shadow)">
+    <path d="
+      M 32 24
+      L 82 24
+      L 104 46
+      L 104 100
+      Q 104 108 96 108
+      L 32 108
+      Q 24 108 24 100
+      L 24 32
+      Q 24 24 32 24
+      Z"
+      fill="url(#paper)"/>
+    <!-- folded corner triangle (back of paper) -->
+    <path d="M 82 24 L 104 46 L 86 46 Q 82 46 82 42 Z" fill="#cdd1de"/>
+    <path d="M 82 24 L 82 42 Q 82 46 86 46 Z" fill="#e3e6ef"/>
+  </g>
+
+  <!-- Text lines -->
+  <rect x="38" y="60"  width="40" height="6" rx="3" fill="#c5cad9"/>
+  <rect x="38" y="74"  width="54" height="6" rx="3" fill="#c5cad9"/>
+  <rect x="38" y="88"  width="30" height="6" rx="3" fill="#c5cad9"/>
+
+  <!-- Page-pin accent: a tiny location dot anchoring the note -->
+  <circle cx="38" cy="42" r="6" fill="#ec4899"/>
+  <circle cx="38" cy="42" r="2.5" fill="#ffffff"/>
+</svg>
